@@ -1,0 +1,14 @@
+# Vercel local CLI folder
+.vercel
+
+# Editor / IDE
+.vscode/
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs & Environment (just in case)
+*.log
+.env
