@@ -456,3 +456,128 @@ body {
   color: #f8fafc;
   border-color: rgba(148, 163, 184, 0.45);
 }
+
+/* ============================================
+   Coming Soon Section Label & Divider
+   ============================================ */
+.coming-soon-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 48px 0 28px;
+}
+
+.coming-soon-divider .divider-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(148, 163, 184, 0.28),
+    transparent
+  );
+}
+
+.coming-soon-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #fcd34d;
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.08);
+  white-space: nowrap;
+}
+
+/* ============================================
+   New Card Themes (Emerald & Amber)
+   ============================================ */
+.theme-emerald {
+  --accent: #10b981;
+  --accent-soft: rgba(16, 185, 129, 0.14);
+  --accent-border: rgba(16, 185, 129, 0.35);
+}
+
+.theme-emerald .badge {
+  color: #6ee7b7;
+  background: rgba(16, 185, 129, 0.12);
+  border-color: rgba(16, 185, 129, 0.28);
+}
+
+.theme-emerald .icon-box {
+  color: #34d399;
+  background: rgba(16, 185, 129, 0.12);
+  border-color: rgba(16, 185, 129, 0.25);
+}
+
+.theme-amber {
+  --accent: #f59e0b;
+  --accent-soft: rgba(245, 158, 11, 0.14);
+  --accent-border: rgba(245, 158, 11, 0.35);
+}
+
+.theme-amber .badge {
+  color: #fcd34d;
+  background: rgba(245, 158, 11, 0.12);
+  border-color: rgba(245, 158, 11, 0.28);
+}
+
+.theme-amber .icon-box {
+  color: #fbbf24;
+  background: rgba(245, 158, 11, 0.12);
+  border-color: rgba(245, 158, 11, 0.25);
+}
+
+/* ============================================
+   Coming Soon Card State
+   ============================================ */
+.project-card.coming-soon {
+  cursor: default;
+  border-style: dashed;
+  border-color: rgba(148, 163, 184, 0.24);
+  opacity: 0.86;
+}
+
+.project-card.coming-soon:hover {
+  transform: none;
+  border-color: var(--accent-border, rgba(148, 163, 184, 0.4));
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  opacity: 0.96;
+}
+
+.project-card.coming-soon .cta-btn.cta-disabled {
+  justify-content: center;
+  gap: 8px;
+  color: #94a3b8;
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px dashed rgba(148, 163, 184, 0.28);
+  pointer-events: none;
+}
+
+.soon-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--accent, #f59e0b);
+  box-shadow: 0 0 8px var(--accent, #f59e0b);
+  display: inline-block;
+  animation: soon-pulse 2s ease-in-out infinite;
+}
+
+@keyframes soon-pulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
