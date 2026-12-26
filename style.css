@@ -458,7 +458,7 @@ body {
 }
 
 /* ============================================
-   Coming Soon Section Label & Divider
+  Coming Soon Section Label & Divider
    ============================================ */
 .coming-soon-divider {
   display: flex;
@@ -497,7 +497,7 @@ body {
 }
 
 /* ============================================
-   New Card Themes (Emerald & Amber)
+  New Card Themes (Emerald & Amber)
    ============================================ */
 .theme-emerald {
   --accent: #10b981;
@@ -536,7 +536,7 @@ body {
 }
 
 /* ============================================
-   Coming Soon Card State
+  Coming Soon Card State
    ============================================ */
 .project-card.coming-soon {
   cursor: default;
@@ -581,3 +581,4 @@ body {
     transform: scale(1.15);
   }
 }
+
